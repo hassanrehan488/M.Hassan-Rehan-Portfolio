@@ -1,2 +1,9 @@
-# M.Hassan-Rehan-Portfolio-
-Portfolio of M. Hassan Rehan, Aspiring AI Engineer &amp; Frontend Developer (Aptech student). Tech: HTML, CSS, JS, jQuery. Projects: Alberto Watch, NF Enterprise, Seam House, Shop-Nest. GitHub: hassanrehan488
+# M. Hassan Rehan — Front-End Developer Portfolio
+
+Personal portfolio showcasing live front-end and UI development projects built with semantic HTML5, modern CSS3, and JavaScript.
+
+## Highlights
+- **Obsidian Luxury Dark Theme** with built-in **Dark / Light Mode** toggle
+- **Interactive `developer.js` Hero Card** with one-click copy functionality
+- **7 Live Deployed Projects** across Vercel & Netlify
+- **Fully Responsive** across mobile, tablet, and desktop viewports

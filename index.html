@@ -1,187 +1,288 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>M. Hassan Rehan | Front-End Developer</title>
-<meta name="description" content="Portfolio of M. Hassan Rehan, a front-end developer building clean, responsive websites with HTML, CSS and JavaScript.">
+<meta name="description" content="Portfolio of M. Hassan Rehan, a front-end developer building clean, responsive, and high-craft websites with HTML, CSS, and JavaScript.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="index.css">
 </head>
 <body>
+<div class="ambient-glow" aria-hidden="true"></div>
+<div class="grid-bg" aria-hidden="true"></div>
+
 <header>
   <div class="wrap nav">
     <a class="logo" href="#home">HR<span>.</span></a>
-    <button id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
     <nav aria-label="Main">
       <ul id="links">
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
-        <li><a class="btn cv" href="assets/M_Hassan_Rehan_Resume_Updated.pdf" target="_blank" rel="noopener">View CV</a></li>
+        <li class="nav-cv-mobile"><a class="btn cv" href="assets/M_Hassan_Rehan_Resume_Updated.pdf" target="_blank" rel="noopener">View CV ↗</a></li>
       </ul>
     </nav>
+    <div class="nav-actions">
+      <button id="theme-toggle" class="icon-btn" aria-label="Toggle color theme" title="Switch theme">
+        <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </button>
+      <a class="btn cv desktop-cv" href="assets/M_Hassan_Rehan_Resume_Updated.pdf" target="_blank" rel="noopener">View CV ↗</a>
+      <button id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
   </div>
 </header>
 
 <main id="home">
 <section class="hero">
   <div class="wrap hero-grid">
-    <div>
-      <p class="status"><span class="dot"></span>Open to learning and opportunities</p>
-      <h1>Hi, I’m M. Hassan Rehan. I build clean, responsive websites.</h1>
-      <p class="lead">Front-end developer in Pakistan. I turn ideas into fast, easy-to-use sites, and I ship every project live.</p>
+    <div class="hero-copy reveal">
+      <div class="status"><span class="dot"></span><span>Available for Front-End &amp; UI opportunities</span></div>
+      <h1>Hi, I’m <span class="gradient-text">M. Hassan Rehan</span>.<br>I build clean, responsive websites.</h1>
+      <p class="lead">Front-end developer in Pakistan turning ideas into fast, accessible, and polished web interfaces—with every project shipped live.</p>
       <div class="cta">
-        <a class="btn primary" href="#projects">See my work</a>
-        <a class="btn" href="#contact">Get in touch</a>
+        <a class="btn primary" href="#projects">Explore Projects <span aria-hidden="true">→</span></a>
+        <a class="btn secondary" href="#contact">Get in Touch</a>
       </div>
       <div class="hero-meta">
-        <div><b>6</b>live projects</div>
-        <div><b>3</b>core languages</div>
-        <div><b>Aptech</b>ADSE student</div>
+        <div class="meta-item"><b>7+</b><span>Live projects</span></div>
+        <div class="meta-divider"></div>
+        <div class="meta-item"><b>3</b><span>Core languages</span></div>
+        <div class="meta-divider"></div>
+        <div class="meta-item"><b>Aptech</b><span>ADSE student</span></div>
       </div>
     </div>
-    <div class="code" aria-hidden="true">
-      <div class="bar"><i></i><i></i><i></i><span>developer.js</span></div>
-<pre><span class="k">const</span> developer = {
-  name: <span class="s">'Hassan Rehan'</span>,
-  role: <span class="s">'Front-end Dev'</span>,
-  stack: [<span class="s">'HTML'</span>, <span class="s">'CSS'</span>, <span class="s">'JavaScript'</span>],
-  learning: [<span class="s">'UI Development'</span>],
-  openToWork: <span class="k">true</span>
+
+    <div class="code-wrap reveal">
+      <div class="code-glow" aria-hidden="true"></div>
+      <div class="code">
+        <div class="bar">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <span class="filename">developer.js</span>
+          <button id="copy-code" class="copy-btn" type="button" aria-label="Copy developer snippet">Copy</button>
+        </div>
+<pre id="dev-snippet"><span class="k">const</span> <span class="v">developer</span> = {
+  <span class="p">name</span>: <span class="s">'M. Hassan Rehan'</span>,
+  <span class="p">role</span>: <span class="s">'Front-End &amp; UI Developer'</span>,
+  <span class="p">location</span>: <span class="s">'Pakistan'</span>,
+  <span class="p">stack</span>: [<span class="s">'HTML5'</span>, <span class="s">'CSS3'</span>, <span class="s">'JavaScript'</span>, <span class="s">'jQuery'</span>],
+  <span class="p">focus</span>: [<span class="s">'Responsive Design'</span>, <span class="s">'Clean UI'</span>],
+  <span class="p">openToWork</span>: <span class="b">true</span>
 };
-<span class="c">// always getting better</span><span class="caret"></span></pre>
+
+<span class="c">// Shipping real projects, one commit at a time</span><span class="caret"></span></pre>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="about" class="about">
+<section id="about" class="about reveal">
   <div class="wrap about-grid">
-    <div>
-      <h2>Building my skills, one line at a time.</h2>
-      <p>I’m a student finishing my Matriculation while studying ADSE at Aptech. I care about front-end development, thoughtful design, and sites that work smoothly on every device. I’m still growing as a developer, and I learn fastest by building real things and publishing them.</p>
+    <div class="about-copy">
+      <span class="eyebrow">01 / About Me</span>
+      <h2>Building my craft, one line at a time.</h2>
+      <p>I’m a student completing my Matriculation while pursuing the <strong>ADSE program at Aptech</strong>. I specialize in front-end development, thoughtful visual hierarchy, and responsive layouts that feel effortless across mobile and desktop screens.</p>
+      <p style="margin-top:1rem">I believe the best way to grow as an engineer is by building real products from scratch, refining the details, and deploying them live.</p>
     </div>
     <div class="facts">
-      <div class="fact"><small>Education</small><strong>Matriculation (in progress)</strong></div>
-      <div class="fact"><small>Professional learning</small><strong>ADSE at Aptech (in progress)</strong></div>
-      <div class="fact"><small>Focus</small><strong>Responsive front-end websites</strong></div>
+      <div class="fact">
+        <span class="fact-tag">Academic</span>
+        <strong>Matriculation</strong>
+        <small>In progress — building strong analytical foundations</small>
+      </div>
+      <div class="fact">
+        <span class="fact-tag">Specialization</span>
+        <strong>ADSE at Aptech</strong>
+        <small>Advanced Diploma in Software Engineering (in progress)</small>
+      </div>
+      <div class="fact">
+        <span class="fact-tag">Core Focus</span>
+        <strong>Responsive Front-End &amp; UI</strong>
+        <small>Modern web interfaces, interactive DOM logic &amp; performance</small>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="skills">
+<section id="skills" class="reveal">
   <div class="wrap">
+    <span class="eyebrow">02 / Capabilities</span>
     <h2>My current toolkit.</h2>
     <div class="skills-grid">
-      <div class="skill"><b>5</b><h3>HTML</h3><p>Semantic structure and accessible page layouts.</p></div>
-      <div class="skill"><b>#</b><h3>CSS</h3><p>Responsive layouts, styling, and visual polish.</p></div>
-      <div class="skill"><b>JS</b><h3>JavaScript</h3><p>Interactive features and browser-side logic.</p></div>
-      <div class="skill"><b>jq</b><h3>jQuery</h3><p>DOM manipulation and lightweight interactions.</p></div>
+      <div class="skill">
+        <div class="skill-icon">HTML5</div>
+        <h3>Semantic HTML</h3>
+        <p>Clean, accessible document architecture built for SEO and screen readers.</p>
+      </div>
+      <div class="skill">
+        <div class="skill-icon">CSS3</div>
+        <h3>Modern CSS</h3>
+        <p>Fluid Grid &amp; Flexbox layouts, custom properties, animations, and glassmorphism.</p>
+      </div>
+      <div class="skill">
+        <div class="skill-icon">JS</div>
+        <h3>JavaScript (ES6+)</h3>
+        <p>Dynamic UI states, form validation, LocalStorage persistence, and clean logic.</p>
+      </div>
+      <div class="skill">
+        <div class="skill-icon">jQ</div>
+        <h3>jQuery</h3>
+        <p>Rapid DOM traversal, event handling, and lightweight interactive components.</p>
+      </div>
     </div>
-    <div class="tools"><span class="muted" style="border:0;background:none;padding-left:0">Also familiar with</span><span>Git</span><span>GitHub</span><span>MS Office</span><span>Canva</span></div>
+    <div class="tools">
+      <span class="tools-label">Workflow &amp; Design Tools:</span>
+      <span>Git</span>
+      <span>GitHub</span>
+      <span>Vercel &amp; Netlify</span>
+      <span>Responsive Testing</span>
+      <span>Canva</span>
+      <span>MS Office</span>
+    </div>
   </div>
 </section>
 
-<section id="projects">
+<section id="projects" class="reveal">
   <div class="wrap">
-    <h2>Projects I’ve built and published.</h2>
-    <p class="muted" style="margin-top:1rem">Every project is live. Open one to try it yourself.</p>
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">03 / Selected Work</span>
+        <h2>Projects built &amp; shipped live.</h2>
+      </div>
+      <p class="muted">Every project below is deployed and interactive. Click any card to explore the live build.</p>
+    </div>
+
     <div class="proj-list">
       <article class="proj">
         <a class="shot" href="https://alberto-watch-company-plum.vercel.app/" target="_blank" rel="noopener" aria-label="Open Alberto Watch Company">
-          <div class="chrome"><i></i><i></i><i></i></div>
+          <div class="chrome"><i></i><i></i><i></i><span>alberto-watch-company.vercel.app</span></div>
           <div class="art a1"><div><b>ALBERTO</b><small>Time, refined.</small></div></div>
         </a>
         <div class="info">
+          <span class="proj-num">01 — Luxury E-Commerce</span>
           <h3>Alberto Watch Company</h3>
-          <p class="type">A watch brand website with a premium, product-first feel.</p>
-          <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-          <a class="btn" href="https://alberto-watch-company-plum.vercel.app/" target="_blank" rel="noopener">View live site ↗</a>
+          <p class="type">A luxury watch storefront crafted with dark editorial aesthetics, refined typography, and product-first presentation.</p>
+          <div class="chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive UI</span></div>
+          <a class="btn secondary" href="https://alberto-watch-company-plum.vercel.app/" target="_blank" rel="noopener">View Live Site ↗</a>
         </div>
       </article>
+
       <article class="proj">
         <a class="shot" href="https://nf-enterpriser.netlify.app/" target="_blank" rel="noopener" aria-label="Open NF Enterpriser">
-          <div class="chrome"><i></i><i></i><i></i></div>
+          <div class="chrome"><i></i><i></i><i></i><span>nf-enterpriser.netlify.app</span></div>
           <div class="art a2"><div><b>Built on trust.</b><small>NF Enterpriser</small></div></div>
         </a>
         <div class="info">
+          <span class="proj-num">02 — Corporate Website</span>
           <h3>NF Enterpriser</h3>
-          <p class="type">A business website that presents services clearly and builds credibility.</p>
-          <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-          <a class="btn" href="https://nf-enterpriser.netlify.app/" target="_blank" rel="noopener">View live site ↗</a>
+          <p class="type">A structured corporate web presence designed to communicate enterprise services clearly and establish client trust.</p>
+          <div class="chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+          <a class="btn secondary" href="https://nf-enterpriser.netlify.app/" target="_blank" rel="noopener">View Live Site ↗</a>
         </div>
       </article>
+
       <article class="proj">
         <a class="shot" href="https://seam-house.netlify.app/" target="_blank" rel="noopener" aria-label="Open Seam House">
-          <div class="chrome"><i></i><i></i><i></i></div>
+          <div class="chrome"><i></i><i></i><i></i><span>seam-house.netlify.app</span></div>
           <div class="art a3"><div><b>Seam House</b><small>Style that fits you</small></div></div>
         </a>
         <div class="info">
+          <span class="proj-num">03 — Fashion &amp; Apparel</span>
           <h3>Seam House</h3>
-          <p class="type">A fashion and clothing website with an editorial look.</p>
-          <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-          <a class="btn" href="https://seam-house.netlify.app/" target="_blank" rel="noopener">View live site ↗</a>
+          <p class="type">An editorial clothing and fashion showcase pairing warm neutral tones with lookbook-inspired layouts.</p>
+          <div class="chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+          <a class="btn secondary" href="https://seam-house.netlify.app/" target="_blank" rel="noopener">View Live Site ↗</a>
         </div>
       </article>
+
       <article class="proj">
         <a class="shot" href="https://shopnest-ecommerce-web.netlify.app/" target="_blank" rel="noopener" aria-label="Open ShopNest">
-          <div class="chrome"><i></i><i></i><i></i></div>
+          <div class="chrome"><i></i><i></i><i></i><span>shopnest-ecommerce-web.netlify.app</span></div>
           <div class="art a4"><div><b>shopnest.</b><small>Find your everyday favorites</small></div></div>
         </a>
         <div class="info">
+          <span class="proj-num">04 — Retail Storefront</span>
           <h3>ShopNest</h3>
-          <p class="type">An e-commerce storefront for browsing and shopping everyday products.</p>
-          <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-          <a class="btn" href="https://shopnest-ecommerce-web.netlify.app/" target="_blank" rel="noopener">View live site ↗</a>
+          <p class="type">A modern multi-category e-commerce storefront designed for effortless product browsing and clean visual hierarchy.</p>
+          <div class="chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+          <a class="btn secondary" href="https://shopnest-ecommerce-web.netlify.app/" target="_blank" rel="noopener">View Live Site ↗</a>
         </div>
       </article>
+
       <article class="proj">
         <a class="shot" href="https://authentication-psi-drab.vercel.app/" target="_blank" rel="noopener" aria-label="Open Authentication Web App">
-          <div class="chrome"><i></i><i></i><i></i></div>
+          <div class="chrome"><i></i><i></i><i></i><span>authentication-psi-drab.vercel.app</span></div>
           <div class="art a5"><div><b>Welcome back.</b><small>Login &amp; Sign Up</small></div></div>
         </a>
         <div class="info">
+          <span class="proj-num">05 — Interactive UI Component</span>
           <h3>Authentication Web App</h3>
-          <p class="type">A responsive login and sign-up interface with form validation and a password show/hide toggle.</p>
-          <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Form validation</span></div>
-          <div class="cta">
-            <a class="btn" href="https://authentication-psi-drab.vercel.app/" target="_blank" rel="noopener">View live site ↗</a>
-            <a class="btn ghost" href="https://github.com/hassanrehan488/Authentication" target="_blank" rel="noopener">GitHub ↗</a>
-          </div>
+          <p class="type">A responsive login and sign-up flow featuring real-time client-side form validation and password visibility toggles.</p>
+          <div class="chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Form Validation</span></div>
+          <a class="btn secondary" href="https://authentication-psi-drab.vercel.app/" target="_blank" rel="noopener">View Live Site ↗</a>
         </div>
       </article>
+
       <article class="proj">
         <a class="shot" href="https://to-doweb-gamma.vercel.app/" target="_blank" rel="noopener" aria-label="Open To-Do List Executive Edition">
-          <div class="chrome"><i></i><i></i><i></i></div>
+          <div class="chrome"><i></i><i></i><i></i><span>to-doweb-gamma.vercel.app</span></div>
           <div class="art a6"><div><b>Executive</b><small>To-Do List, in gold</small></div></div>
         </a>
         <div class="info">
+          <span class="proj-num">06 — Productivity App</span>
           <h3>To-Do List: Executive Edition</h3>
-          <p class="type">A dark glassmorphism to-do app with gold accents that saves your tasks in the browser.</p>
-          <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>LocalStorage</span></div>
-          <div class="cta">
-            <a class="btn" href="https://to-doweb-gamma.vercel.app/" target="_blank" rel="noopener">View live site ↗</a>
-            <a class="btn ghost" href="https://github.com/hassanrehan488/To-Do_APP" target="_blank" rel="noopener">GitHub ↗</a>
-          </div>
+          <p class="type">A dark glassmorphism task manager accented with champagne gold and powered by browser LocalStorage persistence.</p>
+          <div class="chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>LocalStorage</span></div>
+          <a class="btn secondary" href="https://to-doweb-gamma.vercel.app/" target="_blank" rel="noopener">View Live Site ↗</a>
+        </div>
+      </article>
+
+      <article class="proj">
+        <a class="shot" href="https://ios-calculator-teal.vercel.app/" target="_blank" rel="noopener" aria-label="Open iOS Calculator">
+          <div class="chrome"><i></i><i></i><i></i><span>ios-calculator-teal.vercel.app</span></div>
+          <div class="art a7"><div><b>0123</b><small>iOS-inspired calculator</small></div></div>
+        </a>
+        <div class="info">
+          <span class="proj-num">07 — Utility Web App</span>
+          <h3>iOS Calculator</h3>
+          <p class="type">A tactile, iOS-inspired calculator engineered with accurate arithmetic state handling and crisp button feedback.</p>
+          <div class="chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+          <a class="btn secondary" href="https://ios-calculator-teal.vercel.app/" target="_blank" rel="noopener">View Live Site ↗</a>
         </div>
       </article>
     </div>
   </div>
 </section>
 
-<section id="contact" style="padding-top:0">
+<section id="contact" class="reveal" style="padding-top:0">
   <div class="wrap">
     <div class="contact">
-      <h2>Have a project in mind? Let’s talk.</h2>
-      <p class="muted">I’m happy to connect, share ideas, and learn from new people. Email is the fastest way to reach me.</p>
+      <div class="contact-head">
+        <span class="eyebrow">04 / Let’s Connect</span>
+        <h2>Have a project or role in mind? Let’s talk.</h2>
+        <p class="muted">I’m open to front-end internships, freelance websites, and collaborative projects. Email or WhatsApp is the fastest way to reach me.</p>
+      </div>
       <div class="links">
-        <a href="mailto:h19490488@gmail.com"><small>Email</small><b>h19490488@gmail.com</b></a>
-        <a href="https://wa.me/923373042493" target="_blank" rel="noopener"><small>Whatsapp</small><b>0337-3042493</b></a>
-        <a href="https://github.com/hassanrehan488" target="_blank" rel="noopener"><small>GitHub</small><b>github.com/hassanrehan488</b></a>
-        <a href="https://linkedin.com/in/muhammad-hassan-rehan-b06a6a420" target="_blank" rel="noopener"><small>LinkedIn</small><b>Connect with me</b></a>
+        <a href="mailto:h19490488@gmail.com">
+          <small>Email</small>
+          <b>h19490488@gmail.com ↗</b>
+        </a>
+        <a href="https://wa.me/923373042493" target="_blank" rel="noopener">
+          <small>WhatsApp</small>
+          <b>+92 337-3042493 ↗</b>
+        </a>
+        <a href="https://github.com/hassanrehan488" target="_blank" rel="noopener">
+          <small>GitHub</small>
+          <b>github.com/hassanrehan488 ↗</b>
+        </a>
+        <a href="https://linkedin.com/in/muhammad-hassan-rehan-b06a6a420" target="_blank" rel="noopener">
+          <small>LinkedIn</small>
+          <b>Muhammad Hassan Rehan ↗</b>
+        </a>
       </div>
     </div>
   </div>
@@ -190,17 +291,77 @@
 
 <footer>
   <div class="wrap">
-    <span>© <span id="yr">2026</span> M. Hassan Rehan. Designed and built by me.</span>
-    <a href="assets/M_Hassan_Rehan_Resume_Updated.pdf" target="_blank" rel="noopener">View CV</a>
+    <span>© <span id="yr">2026</span> M. Hassan Rehan. Crafted with clean code.</span>
+    <div class="footer-links">
+      <a href="#home">Back to top ↑</a>
+      <a href="assets/M_Hassan_Rehan_Resume_Updated.pdf" target="_blank" rel="noopener">Download CV</a>
+    </div>
   </div>
 </footer>
 
 <script>
 (function(){
-  var b=document.getElementById('menu'),l=document.getElementById('links');
-  b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o)});
-  l.addEventListener('click',function(e){if(e.target.tagName==='A'){l.classList.remove('open');b.setAttribute('aria-expanded','false')}});
-  document.getElementById('yr').textContent=new Date().getFullYear();
+  // Mobile menu toggle
+  var menuBtn = document.getElementById('menu'), links = document.getElementById('links');
+  menuBtn.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open);
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  // Dynamic year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Theme switcher (Dark Obsidian Luxury default + Clean Light mode)
+  var root = document.documentElement;
+  var themeBtn = document.getElementById('theme-toggle');
+  var savedTheme = localStorage.getItem('hr-theme');
+  if(savedTheme === 'light'){
+    root.classList.remove('dark');
+  }
+  themeBtn.addEventListener('click', function(){
+    var isDark = root.classList.toggle('dark');
+    localStorage.setItem('hr-theme', isDark ? 'dark' : 'light');
+  });
+
+  // Copy code snippet button
+  var copyBtn = document.getElementById('copy-code');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var raw = "const developer = {\n  name: 'M. Hassan Rehan',\n  role: 'Front-End & UI Developer',\n  location: 'Pakistan',\n  stack: ['HTML5', 'CSS3', 'JavaScript', 'jQuery'],\n  focus: ['Responsive Design', 'Clean UI'],\n  openToWork: true\n};";
+      navigator.clipboard.writeText(raw).then(function(){
+        copyBtn.textContent = 'Copied!';
+        copyBtn.classList.add('copied');
+        setTimeout(function(){
+          copyBtn.textContent = 'Copy';
+          copyBtn.classList.remove('copied');
+        }, 1800);
+      });
+    });
+  }
+
+  // Subtle scroll reveal
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('visible'); });
+  }
 })();
 </script>
 </body>
